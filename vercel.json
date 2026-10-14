@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "destination": "https://autobrand.site/ig-booking",
+      "permanent": false
+    },
+    {
       "source": "/:path*",
       "destination": "https://autobrand.site/ig-booking",
       "permanent": false
